@@ -1,5 +1,6 @@
 <div align="center">
 <img src="assets/spendly-logo.svg" alt="Spendly Logo" width="320" />
+    
 ### Personal Expense Tracker
 
 **Track your money. Understand your habits. Stay in control.**
