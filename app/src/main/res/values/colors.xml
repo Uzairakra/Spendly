@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary: Vibrant Green (Chroma 48, Tone 40) -->
+    <color name="primary">#4C663B</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#C4E8B2</color>
+    <color name="onPrimaryContainer">#0B2102</color>
+
+    <!-- Secondary: Muted Green (Same Hue, Chroma 16, Tone 40) -->
+    <color name="secondary">#757E71</color>
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="secondaryContainer">#C8D2C2</color>
+    <color name="onSecondaryContainer">#121A0E</color>
+
+    <!-- Tertiary: Teal-Blue (Hue +60°, Chroma 24, Tone 40) -->
+    <color name="tertiary">#586876</color>
+    <color name="onTertiary">#FFFFFF</color>
+    <color name="tertiaryContainer">#BEE0F9</color>
+    <color name="onTertiaryContainer">#0F1E2A</color>
+
+    <!-- Surface -->
+    <color name="background">#FBFBF4</color>
+    <color name="onBackground">#1A1C18</color>
+    <color name="surface">#FBFBF4</color>
+    <color name="onSurface">#1A1C18</color>
+    <color name="surfaceVariant">#E1E4DB</color>
+    <color name="onSurfaceVariant">#454840</color>
+
+    <!-- Outline -->
+    <color name="outline">#76796F</color>
+    <color name="outlineVariant">#C6C9BF</color>
+
+    <!-- Error -->
+    <color name="error">#BA1A1A</color>
+    <color name="onError">#FFFFFF</color>
+    <color name="errorContainer">#FFDAD6</color>
+    <color name="onErrorContainer">#410002</color>
+
+    <!-- App Semantic Colors (Light Theme) -->
+    <color name="card_surface">#FFFFFF</color>
+    <color name="card_surface_elevated">#F8FFFFFF</color>
+    <color name="card_stroke">#154C663B</color>
+    <color name="card_stroke_expense">#15C62828</color>
+    <color name="divider_color">#E1E4DB</color>
+
+    <color name="income_green">#2E7D32</color>
+    <color name="income_bg">#E8F5E9</color>
+    <color name="expense_red">#C62828</color>
+    <color name="expense_bg">#FFEBEE</color>
+
+    <!-- Glass & Card Overlays -->
+    <color name="glass_surface">#EDFFFFFF</color>
+    <color name="glass_stroke">#304C663B</color>
+    <color name="bottom_sheet_bg">#F0FFFFFF</color>
+    <color name="bottom_sheet_stroke">#404C663B</color>
+
+    <!-- Guest & Warning Banner -->
+    <color name="warning_card_bg">#FFFDF5</color>
+    <color name="warning_stroke">#60FF9800</color>
+    <color name="warning_primary">#E65100</color>
+    <color name="warning_text">#8D4300</color>
+
+    <!-- Hero Card Gradient -->
+    <color name="hero_card_start">#2D5016</color>
+    <color name="hero_card_center">#3D6B22</color>
+    <color name="hero_card_end">#4C7A30</color>
+
+    <!-- Background Gradient -->
+    <color name="bg_gradient_start">#FAFFFE</color>
+    <color name="bg_gradient_end">#F2F7EE</color>
+
+    <!-- Navigation -->
+    <color name="bottom_nav_bg">#F8FFFFFF</color>
+
+    <!-- Chart & Category Colors -->
+    <color name="chart_center_circle">#FFFFFF</color>
+    <color name="chart_empty_track">#E1E4DB</color>
+</resources>

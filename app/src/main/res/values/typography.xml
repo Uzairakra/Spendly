@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Total Balance Display Font: BBH Bogle (Google Font) -->
+    <style name="TextAppearance.Spendly.Balance.Bogle" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="fontFamily">@font/bbh_bogle</item>
+        <item name="android:fontFamily">@font/bbh_bogle</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <!-- App-Wide Typography: Fira Sans (Google Font) -->
+    <style name="TextAppearance.Spendly.Display" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="fontFamily">@font/fira_sans</item>
+        <item name="android:fontFamily">@font/fira_sans</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.Spendly.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/fira_sans</item>
+        <item name="android:fontFamily">@font/fira_sans</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Spendly.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/fira_sans</item>
+        <item name="android:fontFamily">@font/fira_sans</item>
+    </style>
+
+    <style name="TextAppearance.Spendly.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/fira_sans</item>
+        <item name="android:fontFamily">@font/fira_sans</item>
+    </style>
+
+    <style name="TextAppearance.Spendly.Caption" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/fira_sans</item>
+        <item name="android:fontFamily">@font/fira_sans</item>
+    </style>
+</resources>

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Spendly</string>
+    <string name="logo_desc">Spendly App</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_to_continue">Track and manage your expenses effortlessly</string>
+    <string name="tab_login">Login</string>
+    <string name="tab_register">Sign Up</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="btn_login">Log In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="btn_guest">Continue as Guest</string>
+    <string name="guest_hint">Explore without an account. You can save and link your data later.</string>
+    <string name="or_divider">OR</string>
+</resources>
