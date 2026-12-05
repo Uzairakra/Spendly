@@ -258,13 +258,6 @@ git clone https://github.com/Uzairakra/Spendly.git
 
 ---
 
-## Current Implementation Scope
-
-The current codebase includes account registration/login, Guest Mode, transaction management, transaction search and filters, dashboard summaries, statistics, category-wise expense visualization, and guest transaction transfer.
-
-The assignment document also describes custom category management, monthly category budgets, and monthly/yearly reports. These features are **not represented in the code reviewed for this README**, so they are not listed as implemented features here.
-
----
 
 ## Developer
 
